@@ -1,0 +1,17 @@
+{
+  "name": "AirStrings — Spatial Music & Riyaz Studio",
+  "short_name": "AirStrings",
+  "description": "Play 10 local virtual instruments, AirDrums, Indian Harmonium, Custom Spatial Strings, and practice with Riyaz Studio directly in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0E12",
+  "theme_color": "#0D0E12",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
